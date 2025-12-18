@@ -1,0 +1,461 @@
+@media (max-width: 1200px) {
+
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+
+    }
+
+    .contact-data a {
+        display: none;
+    }
+
+    .nav-menu div {
+        display: inline-block;
+        padding: 5px;
+        background: chartreuse;
+        color: black;
+        border-radius: 10px;
+        margin-right: 20px;
+    }
+
+    .nav-menu a {
+        display: none;
+    }
+
+    /* ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+
+    .hero-content h1 {
+        font-size: 40px;
+
+    }
+
+    .pricing-row {
+        flex-direction: column;
+        margin: auto;
+
+    }
+
+    .pricing-modal {
+        display: flex;
+        width: 90%;
+    }
+
+    .pricing-row-adjust {
+        display: flex;
+        padding-left: 20%;
+    }
+
+    /* ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+    .service-data {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .service-img-box img {
+        width: 250%;
+    }
+
+    .car-type-model-box {
+        width: 45%;
+    }
+
+    .roadmap-data {
+        font-size: 15px;
+    }
+
+    .roadmap-data h1 {
+        font-size: 30px;
+    }
+
+    /* ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+
+    .payment-section {
+        height: 230vh;
+    }
+
+    .payment-main {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .payment-form {
+        width: 80%;
+    }
+
+
+    .payment-info {
+        /* width: 50%; */
+        text-align: center;
+        width: 100%;
+
+    }
+
+    .payment-info h1 {
+        /* font-size: 50px;
+                    font-weight: bold; */
+        font-size: 50px;
+    }
+
+   
+    
+
+    .payment-box-sepration {
+        display: flex;
+        justify-content: space-between;
+        padding-bottom: 40px;
+
+    }
+
+    .payment-review {
+        /* display: flex;
+    justify-content: space-between;
+    align-items: center; */
+        flex-direction: column;
+        align-items: normal;
+    }
+
+    .payment-review-box {
+        width: 80%;
+    }
+
+    .payment-review-box div {
+        font-weight: 700;
+
+    }
+
+
+    /* ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+    .listing-modal-box-finish {
+
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+
+    }
+    .listing-modal img{
+        width: 150px;
+        height: 150px;
+
+    }
+
+
+
+    /* ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+
+    .vehical-sell-section {
+
+        z-index: 98px;
+        height: 1000px;
+    }
+
+
+    .vehical-sell-mainbox {
+
+        flex-direction: column;
+
+    }
+
+
+
+    .vehical-sell-image-1 {
+        height: 280px;
+        width: 130px;
+        left: 0;
+        top: 150px;
+    }
+
+    .vehical-sell-image-2 {
+        height: 230px;
+        width: 130px;
+        top: 60px;
+        left: 30%;
+    }
+
+    .vehical-sell-image-3 {
+        height: 130px;
+        width: 130px;
+        left: 30%;
+        top: 340px;
+    }
+
+    .vehical-sell-image-4 {
+        height: 230px;
+        width: 130px;
+        left: 60%;
+        top: 240px;
+    }
+
+    .vehical-sell-image-5 {
+        height: 130px;
+        width: 130px;
+        left: 60%;
+        top: 60px;
+    }
+
+    /* .,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+
+    .our-services-mainbox {
+        /* display: flex;
+    justify-content: space-between; */
+        overflow-x: auto;
+        scrollbar-width: 0;
+
+    }
+
+    /* ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+    .car-review-contant-img {
+   flex-direction: column;
+   gap: 20px;
+}
+.car-review-main-contant {
+    height: 1200px;
+    justify-content: center;
+
+}
+.car-review-contant-img-1 img {
+    border-radius: 20px;
+    height:300px;
+    width: 300px;
+}
+
+.car-review-img-1-tagline div {
+ font-size: 15px;
+}
+.car-review-contant-background{
+    height: 1100px;
+}
+.car-review-contant-img-2-box div{
+    font-size: 10px;
+
+}
+.footer-top-box-heading{
+    font-size: 20px;
+}
+
+}
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 738px) {
+
+    .hero-section,
+    .hero-img-box,
+    .dark-shade {
+        height: 120vh;
+    }
+
+    .hero-content {
+        padding-bottom: 100px;
+    }
+
+    .contact {
+        display: none;
+    }
+
+    .nav-menu a {
+        display: none;
+    }
+
+    /* .  ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+
+
+
+
+    .enquiry-panal-need {
+        display: none;
+    }
+
+    .enquiry-form {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    /* .  ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+
+    .hero-content h1 {
+        font-size: 20px;
+    }
+
+    .hero-content p {
+        font-size: 10px;
+
+    }
+
+    /* .  ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+
+    .navbar div img {
+        width: 100px;
+    }
+
+    /* .  ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+
+    .enquiry-section {
+        bottom: -380px;
+
+    }
+
+    .enquiry-panal-adjust {
+        display: flex;
+        justify-content: center;
+        position: absolute;
+       
+        right: 10%;
+        bottom: -30px;
+
+    }
+    .pricing-load-more-cars a{
+        display: none;
+    }
+
+    /* .  ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+
+
+    .service-img-box img {
+        width: 250%;
+    }
+
+    .car-type-model-box {
+
+        width: 100%;
+
+    }
+
+    /* .,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+
+    .roadmap-box {
+        flex-direction: column;
+        padding-bottom: 50px;
+        align-items: center;
+
+
+    }
+
+    .roadmap-data {
+        font-size: 12px;
+    }
+
+    .roadmap-data h1 {
+        font-size: 20px;
+    }
+
+    .roadmap-box i {
+        font-size: 40px;
+
+    }
+
+    .roadmap-box {
+        width: 100%;
+    }
+
+    .roadmap-alinment {
+        justify-content: center;
+    }
+
+    /* ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+
+
+    .payment-section {
+        height: 300vh;
+    }
+
+
+    .payment-form {
+        width: 100%;
+    }
+
+    .payment-box-sepration {
+        display: flex;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+        padding-bottom: 40px;
+
+    }
+
+    /* ,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,, */
+
+    .vehical-sell-section {
+        height: 1700px;
+    }
+
+
+    .vehical-sell-mainbox {
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .vehical-sell-images {
+        height: auto;
+    }
+
+    .vehical-sell-images div {
+        position: static;
+        width: 100%;
+    }
+
+    /* ............................................ */
+
+    .our-services-mainbox {
+        overflow-x: auto;
+        scrollbar-width: 0;
+
+    }
+
+    .rental-car-main-box {
+        gap: 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+
+    .rental-car-left-box,
+    .rental-car-right-box {
+        width: 100%;
+        /* height: 200px; */
+    }
+
+    .rental-car-left-box .rental-car-left-box-img,
+    .rental-car-right-box .rental-car-right-box-img {
+        position: static;
+        margin: 0 auto;
+    }
+
+    .rental-car-right-box-contant button {
+        border: none;
+        padding: 10px 20px;
+        background-color: var(--color-chartreuse);
+        border-radius: 10px;
+        margin-top: 60px;
+    }
+    .footer-box{
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+    }
+    .footer-main-box{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        gap: 10px;
+    }
+
+    .event-tagline div{
+        font-size:20px ;
+    }
+    .event-tagline p{
+        font-size:10px ;
+    }
+
+    ..footer-email-fill input {
+    padding: 10px 30px;
+  
+}
+
+
+}
